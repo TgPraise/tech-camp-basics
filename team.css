@@ -1,0 +1,333 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar Styles */
+header {
+  width: 100%;
+  background: #0a3d62;
+  padding: 1rem 2rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #f9ca24;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    background: #0a3d62;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    padding: 1rem;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+
+.hero-section {
+    padding: 2rem;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.bg-div {
+    width: 30%;
+    height: 100%;
+    background-color: #c4b35d;
+    position: absolute;
+    top: 8rem;
+    right: 7rem;
+}
+
+.hero-img {
+    width: 60%;
+    height: 100%;
+    background-image: url(./close-up-team-working-together_2.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 3;
+    right: 15rem;
+}
+
+.hero-content {
+    width: 40%;
+    height: 60vh;
+    position: absolute;
+    bottom: -5rem;
+    right: 10rem;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: #000;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #555;
+    line-height: 1.5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-content button {
+    padding: 0.8rem 2rem;
+    font-size: 1.4rem;
+    color: #fff;
+    background-color: #c4b35d;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.hero-content button:hover {
+    background-color: #a3944a;
+}
+
+.people {
+    padding-top: 5rem;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.people-container{
+    width: 100%;
+    height: 30vh;
+    text-align: center;
+    margin-bottom: 50px;   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.people-container h2{
+    font-size: 3rem;
+    font-weight: 500;
+    color: #000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.people-container .peopple-para{
+    font-size: 1.2rem;
+    color: #000;
+    width: 50%;
+    line-height: 1.5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+
+.people-cards-holder{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.people-card{
+    width: 22%;
+    height: 350px;
+    /* border: 1px solid red; */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.people-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.people-card-img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 5px solid #c4b35d;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.people1{
+    background-image: url(./team/08392312-cc90-4cf4-ab6f-ee20031676c4.jfif);
+}
+
+.people2{
+    background-image: url(./team/3d520a2f-263a-4f2d-a493-c8a57034423c.jfif);
+    background-position: top;
+}
+
+.people3{
+    background-image: url(./team/45d1fbd9-16e3-407a-8657-3c730435b9d5.jfif);
+}
+
+.people4{
+    background-image: url(./team/61975e8e-abba-42e2-8976-402bb42c2908.jfif);
+    background-position: top;
+}
+
+.people5{
+    background-image: url(./team/948902a0-aa6d-48f7-bcc0-d0f415b38b2d.jfif);
+    background-position: top;
+}
+
+.people6{
+    background-image: url(./team/Midjourney\,\ inteligência\ Artificial\,\ 8k\,\ imagem….jfif);
+    background-position: top;
+}
+
+.people7{
+    background-image: url(./team/Pinby_\ @theaishaaaa\ 💕.jfif);
+}
+
+.people8{
+    background-image: url(./team/Would\ you\ picture\ him\ as\ your\ virtual\ lover_.jfif);
+    background-position: top;
+}
+
+.people-card h3{
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 0.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.people-card p{
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-section{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 5rem;
+}
+
+.contact-container{
+    width: 80%;
+    height: 100vh;
+    display: flex;
+}
+
+.contact-img, .contact-form{
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.contact-form h3{
+    font-size: 3rem;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.contact-img{
+    background-image: url(./sss.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.form{
+    width: 100%;
+    height: fit-content;
+    padding: 2rem;
+}
+
+.input{
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid black;
+    margin-bottom: 2rem;
+    padding: 1rem;
+}
+
+.contact-btn{
+    padding: 15px 10rem;
+    border-radius: 30px;
+    background-color: #c4b35d;
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+}
